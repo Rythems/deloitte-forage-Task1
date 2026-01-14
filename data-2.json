@@ -1,0 +1,8 @@
+{
+  "device": "device-1",
+  "time": "2020-02-25T00:02:43.000Z",
+  "values": {
+    "temperature": 21.5,
+    "humidity": 60
+  }
+}
